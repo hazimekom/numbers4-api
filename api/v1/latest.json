@@ -1,17 +1,17 @@
 {
-  "draw_no": 7133,
-  "date": "2026-12-10",
+  "draw_no": 7134,
+  "date": "2026-12-11",
   "digits": [
-    8,
+    6,
+    7,
     0,
-    5,
-    0
+    9
   ],
-  "winning_number": "8050",
+  "winning_number": "6709",
   "prize": {
-    "straight": 1180300,
-    "box": 98300,
-    "set_straight": 639300,
-    "set_box": 49100
+    "straight": 1409000,
+    "box": 58700,
+    "set_straight": 733800,
+    "set_box": 29300
   }
 }
