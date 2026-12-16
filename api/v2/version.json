@@ -1,11 +1,11 @@
 {
   "schema": "2.0.0",
-  "generated_at": "2026-12-15T20:48:47+09:00",
+  "generated_at": "2026-12-16T20:37:27+09:00",
   "games": {
     "numbers3": {
-      "latest_draw_no": 7136,
-      "latest_date": "2026-12-15",
-      "total_records": 7136,
+      "latest_draw_no": 7137,
+      "latest_date": "2026-12-16",
+      "total_records": 7137,
       "version_path": "/api/v2/games/numbers3/version.json",
       "latest_path": "/api/v2/games/numbers3/latest.json",
       "draws_full_path": "/api/v2/games/numbers3/draws.full.json",
