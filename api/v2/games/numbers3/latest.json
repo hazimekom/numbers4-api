@@ -1,20 +1,20 @@
 {
   "game": "numbers3",
-  "draw_no": 7141,
-  "draw_date": "2026-12-22",
+  "draw_no": 7142,
+  "draw_date": "2026-12-23",
   "result": {
     "values": [
-      3,
-      7,
-      0
+      6,
+      6,
+      9
     ],
-    "display": "370"
+    "display": "669"
   },
   "prize": {
-    "straight": 119100,
-    "box": 19800,
-    "set_straight": 69400,
-    "set_box": 9900,
-    "mini": 11900
+    "straight": 98900,
+    "box": 32900,
+    "set_straight": 65900,
+    "set_box": 16400,
+    "mini": 9800
   }
 }

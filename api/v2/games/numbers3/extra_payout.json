@@ -1,11 +1,11 @@
 {
   "game": "numbers3",
   "schema": "1.0.0",
-  "generated_at": "2026-12-22T20:49:57+09:00",
+  "generated_at": "2026-12-23T20:48:59+09:00",
   "source_label": "C:\\Users\\hk\\source\\numbers4\\numbers4-api\\data\\numbers3_results_v2.csv",
-  "latest_draw_no": 7141,
-  "latest_date": "2026-12-22",
-  "total_records": 7141,
+  "latest_draw_no": 7142,
+  "latest_date": "2026-12-23",
+  "total_records": 7142,
   "records": [
     {
       "draw_no": 1,
@@ -142823,6 +142823,26 @@
         "set_straight": 69400,
         "set_box": 9900,
         "mini": 11900
+      },
+      "payout_proxy_amount": null,
+      "source_label": "C:\\Users\\hk\\source\\numbers4\\numbers4-api\\data\\numbers3_results_v2.csv"
+    },
+    {
+      "draw_no": 7142,
+      "draw_date": "2026-12-23",
+      "prize_hits": {
+        "straight": null,
+        "box": null,
+        "set_straight": null,
+        "set_box": null,
+        "mini": null
+      },
+      "prize_amounts": {
+        "straight": 98900,
+        "box": 32900,
+        "set_straight": 65900,
+        "set_box": 16400,
+        "mini": 9800
       },
       "payout_proxy_amount": null,
       "source_label": "C:\\Users\\hk\\source\\numbers4\\numbers4-api\\data\\numbers3_results_v2.csv"
