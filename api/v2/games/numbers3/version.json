@@ -1,10 +1,10 @@
 {
   "game": "numbers3",
-  "version": "2026-12-23-7142",
+  "version": "2026-12-24-7143",
   "schema": "2.0.0",
-  "last_update": "2026-12-23T20:48:59.322018+09:00",
-  "latest_draw_no": 7142,
-  "latest_date": "2026-12-23",
-  "total_records": 7142,
-  "source_sha256": "0e2bb3a4410df9baac138cb0a6fb8fbfebc70cbf844e72bf6c312ef89af1f071"
+  "last_update": "2026-12-24T20:48:05.677760+09:00",
+  "latest_draw_no": 7143,
+  "latest_date": "2026-12-24",
+  "total_records": 7143,
+  "source_sha256": "2829128461269dedbcae6544b7dcebfbb0adee03c131c9a793c1c58f4c9f892a"
 }
