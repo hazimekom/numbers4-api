@@ -135734,5 +135734,24 @@
       "set_box": 6200,
       "mini": 7500
     }
+  },
+  {
+    "draw_no": 7145,
+    "draw_date": "2026-12-28",
+    "result": {
+      "values": [
+        4,
+        7,
+        7
+      ],
+      "display": "477"
+    },
+    "prize": {
+      "straight": 119200,
+      "box": 39700,
+      "set_straight": 79400,
+      "set_box": 19800,
+      "mini": 11900
+    }
   }
 ]
